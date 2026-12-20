@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Mounish2311/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Mounish2311/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Mounish2311/Leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Mounish2311/Leetcode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Mounish2311/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Mounish2311/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mounish2311/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Mounish2311/Leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Mounish2311/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Mounish2311/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Mounish2311/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mounish2311/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Mounish2311/Leetcode/tree/master/0268-missing-number) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Mounish2311/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Mounish2311/Leetcode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
